@@ -1,1 +1,10 @@
-Welcome to the TEAM 09 project wiki!
+### 나혼자만스피드업
+2025 SWPP TEAM 09
+
+김민서 박병호 임민수 오정윤
+
+### 악당을 쫓다 보니 어느새 세계를 구하고 있었다?!
+
+[프로젝트 제안서](https://docs.google.com/document/d/1RbmGRdpktHMVV2jyoZVc2WltuK_SfVxngtjmWRWIQos/edit?usp=sharing)
+
+스케줄 (액세스 권한 수정 후 업로드)
