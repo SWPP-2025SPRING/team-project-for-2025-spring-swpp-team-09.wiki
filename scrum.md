@@ -6,6 +6,6 @@
 20분
 
 ### 문서
-- [sprint1 scrum1](스프린트-1-스크럼-1)
+- [sprint1 scrum1](sprint1-scrum1)
 - sprint1 scrum2
 ...
