@@ -8,3 +8,8 @@
 
 ## 스크럼
 - [스크럼 요약](scrum)
+
+## 기타 문서
+- Design Pattern
+- Assets
+- Refactor
