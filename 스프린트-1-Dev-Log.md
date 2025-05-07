@@ -18,7 +18,7 @@
 | 진행 시간  | 2025.05.04 14:00 ~ 16:00, 20:00 ~ 23:00 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 | [Small/Terrain Mesh 개발 문서] (https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
+| 내역 | [Small/Terrain Mesh 개발 문서](https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -28,7 +28,7 @@
 | 진행 시간  | 2025.05.05 21:00 ~ 24:00 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 | [Small/Terrain Mesh 개발 문서] (https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
+| 내역 | [Small/Terrain Mesh 개발 문서](https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -38,7 +38,7 @@
 | 진행 시간  | 2025.05.06 13:00 - 17:30 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 | [Small/Terrain Mesh 개발 문서] (https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
+| 내역 | [Small/Terrain Mesh 개발 문서](https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -48,6 +48,6 @@
 | 진행 시간  | 2025.05.06 20:00 - 22:00, 2025.05.07 13:00 - 15:30 |
 | 장소       | 집, 윗공대 |
 | 참여자  | 임민수 |
-| 내역 | [Small/Terrain Mesh 개발 문서] (https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
+| 내역 | [Small/Terrain Mesh 개발 문서](https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
 
 ## ~25.05.10
