@@ -11,4 +11,4 @@
 | 진행 시간  | 2025.04.28 18:00 ~ 20:00 |
 | 장소       | 집 |
 | 참여자  | 김민서 |
-| 내역 | [PR 5](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/5) or [commitID]([f980c7b](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/5/commits/f980c7b7dd2feac84d7efe8c25de405eb7192a62)) |
+| 내역 | [PR 5](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/5) or commitID [f980c7b](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/5/commits/f980c7b7dd2feac84d7efe8c25de405eb7192a62) |
