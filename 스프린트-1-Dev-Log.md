@@ -10,5 +10,44 @@
 | 참여자  | 오정윤 |
 | 내역 | [PR 5](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/5) |
 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 06 |
+| 목표  | Small mesh 개발 |
+| 작업 내용  | 나무 메쉬 및 텍스쳐 구현 |
+| 진행 시간  | 2025.05.04 14:00 ~ 16:00, 20:00 ~ 23:00 |
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 06 |
+| 목표  | Small mesh 개발 |
+| 작업 내용  | 돌 메쉬 및 텍스쳐 구현 |
+| 진행 시간  | 2025.05.05 21:00 ~ 24:00 |
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 06 |
+| 목표  | Small mesh 개발 |
+| 작업 내용  | 꽃 메쉬 및 텍스쳐 구현 |
+| 진행 시간  | 2025.05.06 13:00 - 17:00 |
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 06 |
+| 목표  | terrain mesh 개발 |
+| 작업 내용  | 연꽃잎, 산, 땅 메쉬 및 텍스쳐 구현 |
+| 진행 시간  | 2025.05.06 20:00 - 22:00, 2025.05.07 13:00 - 15:00 |
+| 장소       | 집, 윗공대 |
+| 참여자  | 임민수 |
+| 내역 | https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing |
 
 ## ~25.05.10
