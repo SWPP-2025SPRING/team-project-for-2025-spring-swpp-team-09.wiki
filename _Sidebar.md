@@ -10,7 +10,7 @@
 - [스크럼 요약](scrum)
 
 ## 기타 문서
-- Dev Log
+- [Dev Log](Dev-Log)
 - Design Pattern
 - Assets
 - Refactor
