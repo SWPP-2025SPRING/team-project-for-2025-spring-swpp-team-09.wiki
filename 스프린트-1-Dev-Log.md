@@ -73,3 +73,12 @@
 
 
 ## ~25.05.10
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 21 |
+| 목표  | stage 1 script 작성 |
+| 작업 내용  | EnemyController, WaterZone 스크립트 추가, extra_code.txt에 기존 스크립트 수정사항 기록 |
+| 진행 시간  | 2025.05.09 20:00 ~ 23:00 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 9](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/9) |
