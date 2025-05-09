@@ -50,4 +50,15 @@
 | 참여자  | 임민수 |
 | 내역 | [Small/Terrain Mesh 개발 문서](https://docs.google.com/document/d/1ZuTBQ2iry1jB2X8gEIZCt-uH6aO4gUeIaPCoM2PdYuc/edit?usp=sharing) |
 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 14 |
+| 목표  | unity PR merge |
+| 작업 내용  | PR 5, 6을 main 브랜치에 병합. 불필요한 파일 제거 및 gitignore 수정 |
+| 진행 시간  | 2025.05.05 18:00 ~ 21:00, 2025.05.07 15:00 ~ 17:00 |
+| 장소       | 집, 302동 |
+| 참여자  | 오정윤, 박병호 |
+| 내역 | commitID 10faf04 |
+
+
 ## ~25.05.10
