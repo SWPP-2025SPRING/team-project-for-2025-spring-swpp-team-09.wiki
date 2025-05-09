@@ -7,7 +7,7 @@
 - [스프린트 4](Sprint-4)
 
 ## 스크럼
-- [스크럼 요약](scrum)
+- [Scrum](scrum)
 
 ## 기타 문서
 - [Dev Log](Dev-Log)
