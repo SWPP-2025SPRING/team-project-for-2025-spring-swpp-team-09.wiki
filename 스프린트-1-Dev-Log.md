@@ -112,3 +112,17 @@
 | 참여자  | 임민수 |
 | 내역 | [Player Mesh/Texture 개발 문서](https://docs.google.com/document/d/1BqzJZZ55ns4eKES1tKvMT3JxJRydK6rihbybQVECCNg/edit?usp=sharing) |
 
+## ~25.05.11
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 21 |
+| 목표  | stage 1 script 작성 |
+| 작업 내용  | - EnemyController, WaterZone 스크립트 적용 
+- StartMenuScene, StageSelectScene 구현
+- StageMenuScene, StageSelectScene, StoryScene, Stage1GameScene 연결 |
+| 진행 시간  | 2025.05.09 19:30 ~ 22:30 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | - [PR 11](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/11)
+- [PR 12](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/12)|
+
