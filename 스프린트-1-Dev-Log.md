@@ -117,9 +117,7 @@
 |------------|------|
 | Task ID       | 21 |
 | 목표  | stage 1 script 작성 |
-| 작업 내용  | - EnemyController, WaterZone 스크립트 적용 
-- StartMenuScene, StageSelectScene 구현
-- StageMenuScene, StageSelectScene, StoryScene, Stage1GameScene 연결 |
+| 작업 내용  | * EnemyController, WaterZone 스크립트 적용 * StartMenuScene, StageSelectScene 구현 * StageMenuScene, StageSelectScene, StoryScene, Stage1GameScene 연결 |
 | 진행 시간  | 2025.05.09 19:30 ~ 22:30 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
