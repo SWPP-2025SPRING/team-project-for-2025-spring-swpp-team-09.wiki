@@ -71,6 +71,15 @@
 | 참여자  | 오정윤, 박병호 |
 | 내역 | commit `10faf04` |
 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 02, 03 |
+| 목표  | Big mesh, texture 개발 |
+| 작업 내용  | 무협 건축물 메쉬 및 텍스처 구현 |
+| 진행 시간  | 2025.05.03 19:00 ~ 23:00, 2025.05.06 11:00 ~ 17:00, 20:00 ~ 22:00 |
+| 장소       | 집 |
+| 참여자  | 김민서 |
+| 내역 | [Big/Connection Mesh 개발 문서](https://docs.google.com/document/d/1-fzMIYfDoiukmQ3p3R8quY3lKAnKLm4AmPPECA0Qtrk/edit?usp=sharing) |
 
 ## ~25.05.10
 | 항목       | 내용 |
@@ -82,3 +91,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 9](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/9) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 02, 03 |
+| 목표  | Big mesh, texture 개발 |
+| 작업 내용  | 다리 및 나룻배 메쉬 및 텍스처 구현 |
+| 진행 시간  | 2025.05.08 20:00 ~ 22:00 |
+| 장소       | 집 |
+| 참여자  | 김민서 |
+| 내역 | [Big/Connection Mesh 개발 문서](https://docs.google.com/document/d/1-fzMIYfDoiukmQ3p3R8quY3lKAnKLm4AmPPECA0Qtrk/edit?usp=sharing) |
