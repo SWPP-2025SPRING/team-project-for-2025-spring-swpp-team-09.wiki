@@ -107,7 +107,7 @@
 | Task ID       | 10 |
 | 목표  | Player Mesh, Texture 개발 |
 | 작업 내용  | 주인공/플레이어 메쉬 및 텍스쳐 구현 |
-| 진행 시간  | 2025.05.09 13:00 ~ 190:00, 20:00 ~ 23:00 |
+| 진행 시간  | 2025.05.09 13:00 ~ 19:00, 20:00 ~ 23:00 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Player Mesh/Texture 개발 문서](https://docs.google.com/document/d/1BqzJZZ55ns4eKES1tKvMT3JxJRydK6rihbybQVECCNg/edit?usp=sharing) |
