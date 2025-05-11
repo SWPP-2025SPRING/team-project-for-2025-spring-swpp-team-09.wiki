@@ -6,7 +6,7 @@
 ## 게임 소개
 **악당을 쫓다 보니 어느새 세계를 구하고 있었다?!**<br><br>
 [프로젝트 제안서](https://docs.google.com/document/d/1RbmGRdpktHMVV2jyoZVc2WltuK_SfVxngtjmWRWIQos/edit?usp=sharing)<br>
-스케줄 (액세스 권한 수정 후 업로드)
+[스케줄표](https://docs.google.com/spreadsheets/d/1AEfUM9iPzbG2azzqhxZ7J-5XlTul5fnsbhPrJs3AG2o/edit?usp=sharing)
 
 ## 스프린트 문서
 - [스프린트 1](스프린트-1-문서)
