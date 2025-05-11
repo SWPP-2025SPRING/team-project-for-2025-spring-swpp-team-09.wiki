@@ -22,6 +22,16 @@
 
 | 항목       | 내용 |
 |------------|------|
+| Task ID       | 12, 13 |
+| 목표  |(Stage 1) UI Mapping (Button..) / (Stage 1) Player Control (Run, Dash, Attack, Attack (Sp), Jump) |
+| 작업 내용  | Stage1 게임플레이 UI 및 플레이어 조작 구현 |
+| 진행 시간  | 2025.05.04 18:00 ~ 22:00 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 6](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/6) |
+
+| 항목       | 내용 |
+|------------|------|
 | Task ID       | 06, 07 |
 | 목표  | Small mesh, texture 개발 |
 | 작업 내용  | 돌 메쉬 및 텍스쳐 구현 |
@@ -82,15 +92,6 @@
 | 내역 | [Big/Connection Mesh 개발 문서](https://docs.google.com/document/d/1-fzMIYfDoiukmQ3p3R8quY3lKAnKLm4AmPPECA0Qtrk/edit?usp=sharing) |
 
 ## ~25.05.10
-| 항목       | 내용 |
-|------------|------|
-| Task ID       | 21 |
-| 목표  | stage 1 script 작성 |
-| 작업 내용  | EnemyController, WaterZone 스크립트 추가, extra_code.txt에 기존 스크립트 수정사항 기록 |
-| 진행 시간  | 2025.05.09 20:00 ~ 23:00 |
-| 장소       | 집 |
-| 참여자  | 오정윤 |
-| 내역 | [PR 9](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/9) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -111,6 +112,36 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Player Mesh/Texture 개발 문서](https://docs.google.com/document/d/1BqzJZZ55ns4eKES1tKvMT3JxJRydK6rihbybQVECCNg/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 21 |
+| 목표  | stage 1 script 작성 |
+| 작업 내용  | EnemyController, WaterZone 스크립트 추가, extra_code.txt에 기존 스크립트 수정사항 기록 |
+| 진행 시간  | 2025.05.09 20:00 ~ 23:00 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 9](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/9) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 20 |
+| 목표  | (Stage 1) Player Control +a |
+| 작업 내용  | Dash 구현 |
+| 진행 시간  | 2025.05.09 20:00 ~ 21:00 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 8](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/8) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 19 |
+| 목표  | (Stage 1) Object Deployment (Map Design) |
+| 작업 내용  | Blender Object 이용하여 맵 디자인 |
+| 진행 시간  | 2025.05.09 21:00 ~ 23:00 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 10](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/10) |
 
 ## ~25.05.11
 | 항목       | 내용 |
