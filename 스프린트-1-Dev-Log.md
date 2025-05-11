@@ -28,7 +28,7 @@
 | 진행 시간  | 2025.05.04 18:00 ~ 22:00 |
 | 장소       | 집 |
 | 참여자  | 박병호 |
-| 내역 | [PR 6](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/6) |
+| 내역 | [PR 7](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/7) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -131,7 +131,7 @@
 | 진행 시간  | 2025.05.09 20:00 ~ 21:00 |
 | 장소       | 집 |
 | 참여자  | 박병호 |
-| 내역 | [PR 8](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/8) |
+| 내역 | [PR 10](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/10) |
 
 | 항목       | 내용 |
 |------------|------|
