@@ -28,7 +28,7 @@
 | 진행 시간  | 2025.05.13 00:00 ~ 04:00, 2025.05.13 12:00 ~ 17:00|
 | 장소       | 집 |
 | 참여자  | 김민서 |
-| 내역 | [Map2 Small Objects Mesh 개발 문서] (https://docs.google.com/document/d/1ozOr2VyP9hG3qpx-1haloxxQBueQajTvgtepnCHCZ2M/edit?usp=sharing) |
+| 내역 | [Map2 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1ozOr2VyP9hG3qpx-1haloxxQBueQajTvgtepnCHCZ2M/edit?usp=sharing) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -38,4 +38,4 @@
 | 진행 시간  | 2025.05.13 17:00 ~ 2025.05.13 18:30 |
 | 장소       | 집 |
 | 참여자  | 김민서 |
-| 내역 | [Map2 Small Objects Mesh 개발 문서] (https://docs.google.com/document/d/1ozOr2VyP9hG3qpx-1haloxxQBueQajTvgtepnCHCZ2M/edit?usp=sharing) |
+| 내역 | [Map2 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1ozOr2VyP9hG3qpx-1haloxxQBueQajTvgtepnCHCZ2M/edit?usp=sharing) |
