@@ -39,3 +39,13 @@
 | 장소       | 집 |
 | 참여자  | 김민서 |
 | 내역 | [Map2 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1ozOr2VyP9hG3qpx-1haloxxQBueQajTvgtepnCHCZ2M/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 38 |
+| 목표  |(Stage 1) Map 완성 |
+| 작업 내용  | Terrain, Object 일부 배치 및 기믹 적용 |
+| 진행 시간  | 2025.05.13 21:30 ~ 2025.05.13 22:30 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | Rebase 진행 중 충돌 발생 |
