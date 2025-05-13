@@ -49,3 +49,13 @@
 | 장소       | 집 |
 | 참여자  | 박병호 |
 | 내역 | Rebase 진행 중 충돌 발생 |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 32 |
+| 목표  |(Stage 1) Enemy Character 구현 |
+| 작업 내용  | Enemy Character Mesh 및 Texture 구현 |
+| 진행 시간  | 2025.05.09 17:00 ~ 20:30, 2025.05.11 15:00 ~ 20:30, 2025.05.13 19:30 ~ 2025.05.14 00:30 |
+| 장소       | 집 |
+| 참여자  | 김민서 |
+| 내역 | [Map1 Enemy Mesh 개발 문서](https://docs.google.com/document/d/1TnjhZas-BP4p4xuvt_zPn2ik1EQv6FicnpsuvKAJOJ8/edit?usp=sharing) |
