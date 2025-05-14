@@ -68,7 +68,7 @@
 | 진행 시간  | 2025.05.14 03:00 ~ 04:00, 2025.05.15 00:00 ~ 00:30 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
-| 내역 | [PR 17] (https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/17) |
+| 내역 | [PR 17](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/17) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -78,4 +78,4 @@
 | 진행 시간  | 2025.05.14 12:00 ~ 13:00, 21:20 ~ 22:20 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
-| 내역 | [PR 16] (https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/16) |
+| 내역 | [PR 16](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/16) |
