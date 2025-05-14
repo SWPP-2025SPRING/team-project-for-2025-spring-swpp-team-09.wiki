@@ -59,3 +59,13 @@
 | 장소       | 집 |
 | 참여자  | 김민서 |
 | 내역 | [Map1 Enemy Mesh 개발 문서](https://docs.google.com/document/d/1TnjhZas-BP4p4xuvt_zPn2ik1EQv6FicnpsuvKAJOJ8/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 46 |
+| 목표  | unity 오류 해결 |
+| 작업 내용  | pr 10을 베이스로 pr 11, 12 내용을 병합하여 새로운 PR 생성 |
+| 진행 시간  | 2025.05.14 12:00 ~ 13:00, 21:20 ~ 22:20 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR n] () |
