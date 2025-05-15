@@ -22,7 +22,7 @@
 
 결론:  스테이지2 지금 당장 가능성 모르겠음 +  월요일까지 유니티 팀 다른 업무 존재→ 월요일 회의에 다시 얘기
 
-1. **민수**
+2. **민수**
 - stage3 유니티 맵 시범 구현
     - 길 선택 퍼즐 요소
     - 시간 멈춤 스킬에 따른 특수 장애물 배치 (장애물 통과, 문 통과, …)
@@ -37,18 +37,15 @@
 
 결론: 블렌더 팀이 매쉬 통과 가능한지 테스트 해보기
 
-1. **병호**
-- 맵 디자인 거의 완성 (PR 올림)
-
-**사진 첨부하기!!**
-
+3. **병호**
+- 맵 디자인 거의 완성 (PR 올림, 오늘까지 추가 예정)
+- 플레이어 매시 + 애니메이션 적용해서 오늘 PR 올려놓을 계획
 - 플레이 다 하면 70~80초 정도 (적, 배 배치)
-- 플레이어는 오늘 PR 올려놓을 계획
 
-1. **정윤**
+4. **정윤**
 - 스토리 컷씬 구현 완료
 - 디자인 패턴 정리
-    
+   
     [[Design Pattern 방향성 정리](https://docs.google.com/document/d/1OLnwJyNJ9usVB0Vb6vdqf7_PU9oxjcsDbbVo19_bbeY/edit?usp=sharing)](https://docs.google.com/document/d/1OLnwJyNJ9usVB0Vb6vdqf7_PU9oxjcsDbbVo19_bbeY/edit?usp=sharing)
     
 
