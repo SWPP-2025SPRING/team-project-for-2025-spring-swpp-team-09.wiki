@@ -77,13 +77,13 @@ git에 fbx 올리기
 - stage3 enemy 시작
 - stage3
 
-1. 민수
+2. 민수
 - small object 70~80%
 
-1. 병호
+3. 병호
 - animation controller
 
-1. 정윤
+4. 정윤
 - PR template
 - attack
 - design pattern 문서 작성 ..
