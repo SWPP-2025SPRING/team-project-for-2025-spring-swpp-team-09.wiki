@@ -15,5 +15,5 @@
 - 스프린트 4
 
 ## 기타 문서
-- [스크럼 문서](scrum)
-- [개발 로그](Dev-Log)
+- [Scrum](scrum)
+- [Dev Log](Dev-Log)
