@@ -1,6 +1,6 @@
 ## 0. 진행
 
-2025.05.15 16:00 ~ <br>
+2025.05.15 16:00 ~ 17:00 <br>
 참가자: 전원<br>
 
 ## 1. 각자 역할분담 진행상태 및 PROGRESS REPORT
@@ -9,7 +9,7 @@
 - 가용시간 관련: 스프레드시트 기록 후 스크린샷
 - stage2 맵 디자인
     
-    **사진 첨부하기!!**
+![Map2 Design-1](https://github.com/user-attachments/assets/be450557-f8c2-4220-8cb2-abd8fc925d5d)
     
     난이도에 따라 플레이어 자유도
     
