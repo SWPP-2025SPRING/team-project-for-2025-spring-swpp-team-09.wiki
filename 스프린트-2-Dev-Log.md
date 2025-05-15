@@ -79,3 +79,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 16](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/16) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 35 |
+| 목표  |(Stage 3) Map 구현 |
+| 작업 내용  | Big Object Mesh 제작 (우주정거장 문/벽/바닥) |
+| 진행 시간  | 2025.05.14 14:00 ~ 16:00, 20:00 ~ 24:00|
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
