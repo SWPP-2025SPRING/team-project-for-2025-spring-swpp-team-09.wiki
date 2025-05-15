@@ -99,3 +99,13 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 38 |
+| 목표  |(Stage 1) Map 완성 |
+| 작업 내용  | Terrain, Object 배치 및 기믹 적용 (v3) |
+| 진행 시간  | 2025.05.15 13:00 ~ 2025.05.15 15:00 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 18](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/18) |
