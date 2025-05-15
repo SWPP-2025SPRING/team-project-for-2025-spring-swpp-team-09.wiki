@@ -82,10 +82,20 @@
 
 | 항목       | 내용 |
 |------------|------|
-| Task ID       | 35 |
+| Task ID       | 33 |
 | 목표  |(Stage 3) Map 구현 |
 | 작업 내용  | Big Object Mesh 제작 (우주정거장 문/벽/바닥) |
-| 진행 시간  | 2025.05.14 14:00 ~ 16:00, 20:00 ~ 24:00|
+| 진행 시간  | 2025.05.14 14:00 ~ 16:00, 20:00 ~ 23:00|
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 34 |
+| 목표  |(Stage 3) Map 구현 |
+| 작업 내용  | Big Object Texture 제작 (우주정거장 문/벽/바닥) |
+| 진행 시간  | 2025.05.14 23:00 ~ 24:00|
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
