@@ -46,7 +46,7 @@
 - 스토리 컷씬 구현 완료
 - 디자인 패턴 정리
    
-    [[Design Pattern 방향성 정리](https://docs.google.com/document/d/1OLnwJyNJ9usVB0Vb6vdqf7_PU9oxjcsDbbVo19_bbeY/edit?usp=sharing)](https://docs.google.com/document/d/1OLnwJyNJ9usVB0Vb6vdqf7_PU9oxjcsDbbVo19_bbeY/edit?usp=sharing)
+[Design Pattern 방향성 정리](https://docs.google.com/document/d/1OLnwJyNJ9usVB0Vb6vdqf7_PU9oxjcsDbbVo19_bbeY/edit?usp=sharing)
     
 
 ## 2. Git, FBX (prefab) 파일들 관련 workflow
