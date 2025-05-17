@@ -109,3 +109,13 @@
 | 장소       | 집 |
 | 참여자  | 박병호 |
 | 내역 | [PR 18](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/18) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 35,36 |
+| 목표  |(Stage 3) Small Mesh, texture 구현 |
+| 작업 내용  | Small Object Mesh 및 Texture 제작 (우주정거장) |
+| 진행 시간  | 2025.05.17 15:00 ~ 19:00, 22:00 ~ 24:00|
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
