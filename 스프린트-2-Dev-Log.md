@@ -119,3 +119,23 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 40 |
+| 목표  | player attack motion 구현 |
+| 작업 내용  | player가 enemy를 공격하여 체력을 감소시키는 로직 구현 |
+| 진행 시간  | 2025.05.19 00:00 ~ 01:00, ... |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | 충돌때문에 아직 X |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 44 |
+| 목표  | Design Pattern 문서 작성 |
+| 작업 내용  | Design Pattern 문서 작성 |
+| 진행 시간  | 2025.05.19 14:00 ~ 16:00 |
+| 장소       | 302동 |
+| 참여자  | 오정윤 |
+| 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
