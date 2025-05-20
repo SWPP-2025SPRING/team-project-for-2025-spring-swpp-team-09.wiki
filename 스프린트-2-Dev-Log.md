@@ -317,9 +317,9 @@
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 46 |
-| 목표  | dev 브랜치 fbx 관련 오류 해결 |
-| 작업 내용  | pr 10을 베이스로 pr 11, 12 내용을 병합하여 새로운 PR 생성 |
+| 목표  | PR 19, 21 병합 |
+| 작업 내용  | PR 19, 21에서 필요한 작업내용 발췌 후 PR 22 생성 |
 | 진행 시간  | 2025.05.19 19:00 ~ 19:30 |
 | 장소       | 302동 |
 | 참여자  | 오정윤, 박병호 |
-| 내역 | [PR 16](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/16) |
+| 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
