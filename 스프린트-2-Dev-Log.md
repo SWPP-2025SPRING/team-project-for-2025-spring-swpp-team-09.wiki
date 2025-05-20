@@ -323,3 +323,14 @@
 | 장소       | 302동 |
 | 참여자  | 오정윤, 박병호 |
 | 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 47 |
+| 목표  | design pattern 적용 |
+| 작업 내용  | enemy 제외 코드 분리 (수정 필요) |
+| 진행 시간  | 2025.05.20 17:00 ~ 19:00, 2025.05.20 23:00 ~ 2025.05.21 01:30 (4시간 30분) |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [last commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/3624be80bd67e4c6ec820a68e0a490fd67cbeacb) |
+
