@@ -10,19 +10,19 @@
 - stage3 레이저게이트 완료
 - stage3 enemy는 시작 못함
 
-1. **민수**
+2. **민수**
 - stage3 object 70~80%
  완료
     
 
 결론: 블렌더 팀 작업사항은 Dev Logs에 자세히 표기되어 있음
 
-1. **병호**
+3. **병호**
 - stage1 맵 디자인
 - player
 - animation controller (boolean, trigger 등 player mesh 연동 잘 되는지까지 확인)
 
-1. **정윤**
+4. **정윤**
 - PR template
 - player attack 부분 완료. 하지만 충돌 우려하여 커밋 및 PR은 X 별도 파일에서 동작 확인함.
 - design pattern 문서 작성
@@ -37,16 +37,16 @@
 - stage2 collider 포함 package export
 - 메인 메뉴 디자인
 
-1. 민수
+2. 민수
 - stage3 collider 포함 package export
 
 결론: PP는 map object에 붙일 스크립트 작성
 
-1. 병호
+3. 병호
 - 작업 내용 병합 마무리
 - 가능하면 stage1 폭포
 - stage 2, 3 skill
 
-1. 정윤
+4. 정윤
 - 코드 리팩토링 + attack
 - enemy controller + 여유 있으면 애니메이션까지
