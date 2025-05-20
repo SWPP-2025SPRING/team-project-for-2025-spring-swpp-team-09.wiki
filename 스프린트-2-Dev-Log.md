@@ -139,3 +139,16 @@
 | 장소       | 302동 |
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
+
+## ~25.05.19
+
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 39 |
+| 목표  | Animation Controller 구축 |
+| 작업 내용  | Giovanni Mesh 적용 및 Animatior 구현 |
+| 진행 시간  | 2025.05.18 16:00 ~ 2025.05.18 18:00, 2025.05.19 13:00 ~ 2025.05.19 15:00 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 21](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/21) |
+| 비고 | 다음 Scrum까지 적절한 Animation 탐색 |
