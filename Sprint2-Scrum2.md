@@ -27,7 +27,7 @@
 - player attack 부분 완료. 하지만 충돌 우려하여 커밋 및 PR은 X 별도 파일에서 동작 확인함.
 - design pattern 문서 작성
 
-[[[TEAM09] Sprint2 Design Pattern (예시 코드 수정 필요)](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf?pvs=21)](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf?pvs=21) 
+[[TEAM09] Sprint2 Design Pattern (예시 코드 수정 필요)](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf?pvs=21) 
 
 추후 피그마 추가해야 할 것 같음
 
