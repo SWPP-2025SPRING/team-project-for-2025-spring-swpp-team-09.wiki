@@ -325,6 +325,8 @@
 | 참여자  | 오정윤, 박병호 |
 | 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
 
+## ~25.05.22
+
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
