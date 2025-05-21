@@ -346,4 +346,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [last commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/3624be80bd67e4c6ec820a68e0a490fd67cbeacb) |
-
+### 35. 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 47 |
+| 목표  | design pattern 적용 |
+| 작업 내용  | enemy 제외 디자인 패턴 적용, 동작 확인 |
+| 진행 시간  | 2025.05.21 21:30 ~ 2025.05.22 00:30 (3시간) |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 23](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/23) |
