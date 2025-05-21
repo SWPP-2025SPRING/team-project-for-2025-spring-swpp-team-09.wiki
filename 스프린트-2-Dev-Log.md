@@ -356,3 +356,23 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 23](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/23) |
+### 36. 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 34 |
+| 목표  |(Stage 3) Map 구현 |
+| 작업 내용  | Big Object 제작 (우주정거장 복도/방) |
+| 진행 시간  | 2025.05.21 18:00 ~ 22:00|
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
+### 36. 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 28 |
+| 목표  |(Stage 3) Map 구현 |
+| 작업 내용  | Unity 내 애셋 준비 및 초기 맵 구현|
+| 진행 시간  | 2025.05.21 22:00 ~ 24:00|
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
