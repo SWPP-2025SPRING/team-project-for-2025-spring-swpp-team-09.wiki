@@ -132,7 +132,7 @@
 | 진행 시간  | 2025.05.19 19:00 ~ 19:30 |
 | 장소       | 302동# ~25.05.15
 
-### 25. 
+### 14. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 35,36 |
@@ -142,7 +142,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
-### 26. 
+### 15. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 40 |
@@ -152,7 +152,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | 충돌때문에 아직 X |
-### 27. 
+### 16. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -164,7 +164,7 @@
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
 
 ## ~25.05.19
-### 28. 
+### 17. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 35,36 |
@@ -174,7 +174,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
-### 29. 
+### 18. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 39 |
@@ -185,7 +185,7 @@
 | 참여자  | 박병호 |
 | 내역 | [PR 21](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/21) |
 | 비고 | 다음 Scrum까지 적절한 Animation 탐색 |
-### 30. 
+### 19. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 40 |
@@ -195,7 +195,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | 충돌때문에 아직 X |
-### 31. 
+### 20. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -217,7 +217,7 @@
 | 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
 
 ## ~25.05.22
-### 33. 
+### 21. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -227,7 +227,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
-### 34. 
+### 22. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -237,7 +237,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [last commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/3624be80bd67e4c6ec820a68e0a490fd67cbeacb) |
-### 35. 
+### 23. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -247,7 +247,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 23](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/23) |
-### 36. 
+### 24. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 34 |
@@ -257,7 +257,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
-### 37. 
+### 25. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 28 |
@@ -267,7 +267,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
-### 38. 
+### 26. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 49 |
@@ -277,3 +277,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 24](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/24) |
+### 27. 
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 49 |
+| 목표  | SkillController 및 관련 로직 구현 |
+| 작업 내용  | 병호님 스크립트 + 디자인 패턴 적용하여 SKillController 구현 |
+| 진행 시간  | 2025.05.23 01:00 ~ 03:00 (2시간) |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 25](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/25) |
