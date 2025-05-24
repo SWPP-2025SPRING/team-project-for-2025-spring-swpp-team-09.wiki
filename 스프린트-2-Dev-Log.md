@@ -234,6 +234,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
+| 비고 | 아직 미완성, 퍼즐하고 추가 장애물 구현 필요 |
 
 ### 23. 
 | 항목       | 내용 |
