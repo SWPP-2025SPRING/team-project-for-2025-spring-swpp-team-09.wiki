@@ -133,6 +133,7 @@
 | 진행 시간  | 2025.05.19 19:00 ~ 19:30 |
 | 장소       | 302동 |
 | 참여자  | 박병호, 오정윤 |
+| 내역 | [PR 16](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/16) |
 
 ### 14. 
 | 항목       | 내용 |
