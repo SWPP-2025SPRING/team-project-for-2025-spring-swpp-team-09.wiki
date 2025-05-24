@@ -169,17 +169,6 @@
 ### 17. 
 | 항목       | 내용 |
 |------------|------|
-| Task ID       | 44 |
-| 목표  | Design Pattern 문서 작성 |
-| 작업 내용  | Design Pattern 문서 작성 |
-| 진행 시간  | 2025.05.19 14:00 ~ 16:00 |
-| 장소       | 302동 |
-| 참여자  | 오정윤 |
-| 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
-
-### 18. 
-| 항목       | 내용 |
-|------------|------|
 | Task ID       | 46 |
 | 목표  | PR 19, 21 병합 |
 | 작업 내용  | PR 19, 21에서 필요한 작업내용 발췌 후 PR 22 생성 |
@@ -189,7 +178,7 @@
 | 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
 
 ## ~25.05.22
-### 19. 
+### 18. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -200,7 +189,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
 
-### 20. 
+### 19. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -211,7 +200,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [last commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/3624be80bd67e4c6ec820a68e0a490fd67cbeacb) |
 
-### 21. 
+### 20. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -222,7 +211,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [PR 23](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/23) |
 
-### 22. 
+### 21. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 34 |
@@ -233,7 +222,7 @@
 | 참여자  | 임민수 |
 | 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
 
-### 23. 
+### 22. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -244,7 +233,7 @@
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
 
-### 24. 
+### 23. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 49 |
@@ -255,7 +244,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [PR 24](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/24) |
 
-### 25. 
+### 24. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 50 |
@@ -266,7 +255,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [PR 25](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/25) |
 
-### 26. 
+### 25. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 43 |
@@ -277,7 +266,7 @@
 | 참여자  | 김민서 |
 | 내역 | 아직 구글닥 파일 작성 X |
 
-### 27. 
+### 26. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 50 |
