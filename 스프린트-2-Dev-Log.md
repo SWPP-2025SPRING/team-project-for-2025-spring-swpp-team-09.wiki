@@ -230,7 +230,7 @@
 | Task ID       | 44 |
 | 목표  |(Stage 3) Map prototype |
 | 작업 내용  | Unity 내 Map의 전체적 디자인을 위한 Collider 적용, 초기 맵 구현|
-| 진행 시간  | 2025.05.21 22:00 ~ 24:00, 2025.05.22 10:00 ~ 14:00 (6시간) |
+| 진행 시간  | 2025.05.21 22:00 ~ 24:00, 2025.05.22 00:00 ~ 02:00, 10:00 ~ 14:00 (8시간) |
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
