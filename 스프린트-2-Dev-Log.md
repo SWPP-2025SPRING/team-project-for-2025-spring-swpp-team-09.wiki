@@ -263,7 +263,7 @@
 | Task ID       | 44 |
 | 목표  |(Stage 3) Map prototype |
 | 작업 내용  | Unity 내 애셋 준비 및 초기 맵 구현|
-| 진행 시간  | 2025.05.21 22:00 ~ 24:00|
+| 진행 시간  | 2025.05.21 22:00 ~ 24:00, 2025.05.22 10:00 ~ 13:00|
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
