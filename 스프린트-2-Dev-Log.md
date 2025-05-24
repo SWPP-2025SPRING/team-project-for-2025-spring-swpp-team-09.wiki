@@ -15,7 +15,7 @@
 | Task ID       | 30 |
 | 목표  |(Stage 2) Map 구현 |
 | 작업 내용  | Big Object Texture 구현 (도시 빌딩) |
-| 진행 시간  | 2025.05.12 20:45 ~ 2025.05.12 22:15 |
+| 진행 시간  | 2025.05.12 20:45 ~ 22:15 |
 | 장소       | 집 |
 | 참여자  | 김민서 |
 | 내역 | [Map2 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1Ly_VY53EoTWPFL8J11lQDHbcUJA_I6GS5Azwn94aQx4/edit?usp=sharing) |
@@ -123,6 +123,7 @@
 | 참여자  | 박병호 |
 | 내역 | [PR 21](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/21) |
 | 비고 | 다음 Scrum까지 적절한 Animation 탐색 |
+
 ### 13. 
 | 항목       | 내용 |
 |------------|------|
@@ -142,6 +143,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
+
 ### 15. 
 | 항목       | 내용 |
 |------------|------|
@@ -152,6 +154,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | 충돌때문에 아직 X |
+
 ### 16. 
 | 항목       | 내용 |
 |------------|------|
@@ -163,39 +166,7 @@
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
 
-## ~25.05.19
 ### 17. 
-| 항목       | 내용 |
-|------------|------|
-| Task ID       | 35,36 |
-| 목표  |(Stage 3) Small Mesh, texture 구현 |
-| 작업 내용  | Small Object Mesh 및 Texture 제작 (우주정거장) |
-| 진행 시간  | 2025.05.17 15:00 ~ 19:00, 22:00 ~ 24:00|
-| 장소       | 집 |
-| 참여자  | 임민수 |
-| 내역 | [Map3 Small Objects Mesh 개발 문서](https://docs.google.com/document/d/1tSk03YdvnlU3Cz3CMPTojs7eg-R257SbbOliXBIQlbc/edit?usp=sharing) |
-### 18. 
-| 항목       | 내용 |
-|------------|------|
-| Task ID       | 39 |
-| 목표  | Animation Controller 구축 |
-| 작업 내용  | Giovanni Mesh 적용 및 Animatior 구현 |
-| 진행 시간  | 2025.05.18 16:00 ~ 2025.05.18 18:00, 2025.05.19 13:00 ~ 2025.05.19 15:00 |
-| 장소       | 집 |
-| 참여자  | 박병호 |
-| 내역 | [PR 21](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/21) |
-| 비고 | 다음 Scrum까지 적절한 Animation 탐색 |
-### 19. 
-| 항목       | 내용 |
-|------------|------|
-| Task ID       | 40 |
-| 목표  | player attack motion 구현 |
-| 작업 내용  | player가 enemy를 공격하여 체력을 감소시키는 로직 구현 |
-| 진행 시간  | 2025.05.19 00:00 ~ 01:00, ... |
-| 장소       | 집 |
-| 참여자  | 오정윤 |
-| 내역 | 충돌때문에 아직 X |
-### 20. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -205,7 +176,8 @@
 | 장소       | 302동 |
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
-### 32. 
+
+### 18. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 46 |
@@ -217,7 +189,7 @@
 | 내역 | [PR 22](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/22) |
 
 ## ~25.05.22
-### 21. 
+### 19. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -227,7 +199,8 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [notion](https://www.notion.so/TEAM09-Sprint2-Design-Pattern-1f8c5a52750880368cc8cd78c35d8faf)|
-### 22. 
+
+### 20. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -237,7 +210,8 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [last commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/3624be80bd67e4c6ec820a68e0a490fd67cbeacb) |
-### 23. 
+
+### 21. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 47 |
@@ -247,7 +221,8 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 23](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/23) |
-### 24. 
+
+### 22. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 34 |
@@ -257,7 +232,8 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 Big Objects Mesh 개발 문서](https://docs.google.com/document/d/1IGNJaDoVF-_cTnJMn0odYEtFPNNiOFR2H1v1SWVLax8/edit?usp=sharing) |
-### 25. 
+
+### 23. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 44 |
@@ -267,7 +243,8 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | [Map3 맵디자인 문서](https://docs.google.com/document/d/1RfVOJZY72_r7b7Sdw6EpLLeqDU37i5qULi2L-nBSx0U/edit?usp=sharing) |
-### 26. 
+
+### 24. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 49 |
@@ -277,7 +254,8 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 24](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/24) |
-### 27. 
+
+### 25. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 50 |
@@ -287,7 +265,8 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 25](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/25) |
-### 28. 
+
+### 26. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 43 |
@@ -297,7 +276,8 @@
 | 장소       | 집 |
 | 참여자  | 김민서 |
 | 내역 | 아직 구글닥 파일 작성 X |
-### 29. 
+
+### 27. 
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 50 |
