@@ -17,5 +17,5 @@
 ## 문서
 - [스프린트 1 Dev Logs](스프린트-1-Dev-Log)
 - [스프린트 2 Dev Logs](스프린트-2-Dev-Log)
-- 스프린트 3 Dev Logs
+- [스프린트 3 Dev Logs](스프린트-3-Dev-Log)
 - 스프린트 4 Dev Logs
