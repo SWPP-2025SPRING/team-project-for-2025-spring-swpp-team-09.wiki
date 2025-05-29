@@ -28,4 +28,4 @@
 | 진행 시간  | 2025.05.29 02:00 ~ 03:30 <br>총 1시간 30분 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
-| 내역 |  |
+| 내역 | [commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/96bdf8178932328b514cb210f59c9955fc3ba6ab) |
