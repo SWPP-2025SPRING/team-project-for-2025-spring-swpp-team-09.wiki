@@ -29,3 +29,5 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/96bdf8178932328b514cb210f59c9955fc3ba6ab) |
+
+## ~ 06.02
