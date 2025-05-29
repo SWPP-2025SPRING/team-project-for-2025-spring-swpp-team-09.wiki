@@ -9,3 +9,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | PR 27 |
+### 2.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 62 |
+| 목표  | Testing 문서 작성 |
+| 작업 내용  | Testing 문서를 스케줄표에 작성 |
+| 진행 시간  | 2025.05.28 15:00 ~ 16:00, 2025.05.29 01:00 ~ 02:00 br>총 2시간 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [Testing](https://docs.google.com/spreadsheets/d/1AEfUM9iPzbG2azzqhxZ7J-5XlTul5fnsbhPrJs3AG2o/edit?gid=1233825448#gid=1233825448)  |
