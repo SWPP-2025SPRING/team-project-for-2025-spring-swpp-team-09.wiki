@@ -29,5 +29,14 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [commit](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/96bdf8178932328b514cb210f59c9955fc3ba6ab) |
-
+### 4.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 64 |
+| 목표  | (Stage 2) Object 배치 |
+| 작업 내용  | Stage 2 Design Proto 제작 - Big Object 배치 및 Small Object 일부 배치 |
+| 진행 시간  | 2025.05.28 20:00 ~ 22:00, 2025.05.29 08:00 ~ 09:00 <br>총 3시간 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | Slack/team-09-unity |
 ## ~ 06.02
