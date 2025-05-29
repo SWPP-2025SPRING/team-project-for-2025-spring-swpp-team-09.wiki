@@ -39,4 +39,15 @@
 | 장소       | 집 |
 | 참여자  | 박병호 |
 | 내역 | Slack/team-09-unity |
+### 4.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 67 |
+| 목표  | (Stage 3) Object 배치 |
+| 작업 내용  | Stage 3 Design Proto 유니티로 업로드함 |
+| 진행 시간  | 2025.05.29 16:40 ~ 17:00 (20분) |
+| 장소       | 집 |
+| 참여자  | 임민수 |
+| 내역 | [PR 28] (https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
+
 ## ~ 06.02
