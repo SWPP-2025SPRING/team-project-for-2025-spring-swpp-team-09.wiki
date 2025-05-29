@@ -48,6 +48,6 @@
 | 진행 시간  | 2025.05.29 16:40 ~ 17:00 (20분) |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 | [PR 28] (https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
+| 내역 | [PR 28](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
 
 ## ~ 06.02
