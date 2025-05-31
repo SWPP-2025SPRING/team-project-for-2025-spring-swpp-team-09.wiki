@@ -51,3 +51,24 @@
 | 내역 | [PR 28](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
 
 ## ~ 06.02
+### 5.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 61 |
+| 목표  | Sprint3 자료 정리 및 작성 |
+| 작업 내용  | Sprint3 계획 회의 보고서 작성 |
+| 진행 시간  | 2025.05.31 18:00 ~ 19:00 <br>총 1시간 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [노션](https://www.notion.so/TEAM09-Sprint-3-1ffc5a527508817fbe58fa33ac7b65fe) |
+### 6.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 78, 79 |
+| 목표  | Testing PlayMode code 작성, Testing CI/CD tool 도입 |
+| 작업 내용  | Player Control 관련 PlayMode 코드 작성, unity-test-runner 도입 및 확인 |
+| 진행 시간  | 2025.06.01 00:00 ~ 02:20 <br>총 2시간 20분 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
+
