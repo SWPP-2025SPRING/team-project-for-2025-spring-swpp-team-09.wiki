@@ -5,18 +5,27 @@
 참가자: 전원</p>
 <h2>1. 각자 역할분담 진행상태 및 PROGRESS REPORT</h2>
 
+<html>
+<body>
+<!--StartFragment-->
 이름 | 목표 | 완료한 일 | 완료하지 못한 일 | 비고
 -- | -- | -- | -- | --
 김민서 | 1. Stage (2) (3) Enemy Mesh 제작 |   |   |  
 
 
 <ol start="2">
-<li>Stage2 skill 수정</li>
-<li>Stage2 컨테이너, 바람 기능 준비 |  |
-| 오정윤 | 1. 이슈 템플릿 수정</li>
-<li>testing 코드 작성 및 툴 도입</li>
-<li>Stage1 map 보완 (가능하면) |  |</li>
+<li>현재 Dev branch (PR#24) —&gt; Main branch로 Merge | Stage (2) (3) Enemy Mesh 제작 | PR#24 Merge |  |
+| 임민수 | (Stage 3) 오브젝트 배치 초안 (화요일까지) | - | (Stage 3) 오브젝트 배치 초안  |  |
+| 박병호 | (Stage 2) Object 배치
+(Enemy 제외) | Stage 2 Big Object 배치 완료 + Small Object 일부 배치 | Small Object 일부 배치 (게임 기믹 확정 후 결정) | <a href="https://www.notion.so/STAGE2-DESIGN-201c5a5275088019903edd6599e8f3e4?pvs=21">STAGE2 DESIGN</a>  |
+| 오정윤 | 1. Git LFS 이슈 해결</li>
+<li>(Stage 1) Map 보완</li>
+<li>testing 문서 작성 | 1. Git LFS 이슈 해결</li>
+<li>testing 문서 작성 | (Stage 1) Map 보완 | <a href="https://docs.google.com/spreadsheets/d/1AEfUM9iPzbG2azzqhxZ7J-5XlTul5fnsbhPrJs3AG2o/edit?gid=1233825448#gid=1233825448">https://docs.google.com/spreadsheets/d/1AEfUM9iPzbG2azzqhxZ7J-5XlTul5fnsbhPrJs3AG2o/edit?gid=1233825448#gid=1233825448</a> |</li>
 </ol>
+<!-- notionvc: fae64682-d902-4e7d-bb6f-1c9abefd0b95 --><!--EndFragment-->
+</body>
+</html>
 <p>할 일 (6.2까지):</p>
 <ol>
 <li>Stage2 enemy 배치 (3)</li>
@@ -89,4 +98,14 @@ PR 생성 |  |
 ## 3. 기타 논의 사항
 
 - 다음 스크럼까지 테스팅을 위해 메인 메뉴 → … → Stage 1 플레이해보면서 경험한 버그, 추가 기능 고안해오기
-- testing 관련하여 task 77, 78, 79 추가함
+- testing 관련하여 task 77, 78, 79 추가함| 이름 | 목표 | 완료한 일 | 완료하지 못한 일 | 비고 |
+| --- | --- | --- | --- | --- |
+| 김민서 | 1. Stage (2) (3) Enemy Mesh 제작
+2. 현재 Dev branch (PR#24) —> Main branch로 Merge | Stage (2) (3) Enemy Mesh 제작 | PR#24 Merge |  |
+| 임민수 | (Stage 3) 오브젝트 배치 초안 (화요일까지) | - | (Stage 3) 오브젝트 배치 초안  |  |
+| 박병호 | (Stage 2) Object 배치
+(Enemy 제외) | Stage 2 Big Object 배치 완료 + Small Object 일부 배치 | Small Object 일부 배치 (게임 기믹 확정 후 결정) | [[STAGE2 DESIGN](https://www.notion.so/STAGE2-DESIGN-201c5a5275088019903edd6599e8f3e4?pvs=21)](https://www.notion.so/STAGE2-DESIGN-201c5a5275088019903edd6599e8f3e4?pvs=21)  |
+| 오정윤 | 1. Git LFS 이슈 해결
+2. (Stage 1) Map 보완
+3. testing 문서 작성 | 1. Git LFS 이슈 해결
+2. testing 문서 작성 | (Stage 1) Map 보완 | https://docs.google.com/spreadsheets/d/1AEfUM9iPzbG2azzqhxZ7J-5XlTul5fnsbhPrJs3AG2o/edit?gid=1233825448#gid=1233825448 |
