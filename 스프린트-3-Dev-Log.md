@@ -67,7 +67,7 @@
 | Task ID       | 78, 79 |
 | 목표  | Testing PlayMode code 작성, Testing CI/CD tool 도입 |
 | 작업 내용  | Player Control 관련 PlayMode 코드 작성, unity-test-runner 도입 및 확인 |
-| 진행 시간  | 2025.06.01 00:00 ~ 02:20 <br>총 2시간 20분 |
+| 진행 시간  | 2025.06.01 00:00 ~ 02:20 <br>총 2시간 30분 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
