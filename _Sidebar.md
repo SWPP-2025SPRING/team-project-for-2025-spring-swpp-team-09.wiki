@@ -6,9 +6,6 @@
 - [스프린트 3](스프린트-3-문서)
 - 스프린트 4
 
-## 스크럼
-- [Scrum](scrum)
-
 ## 기타 문서
 - [Dev Log](Dev-Log)
 - [Design Pattern](Design-Pattern)
