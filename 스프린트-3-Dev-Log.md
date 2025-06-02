@@ -92,3 +92,13 @@
 | 참여자  | 박병호 |
 | 내역 | [PR 33](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/33) |
 | 비고 | 벽을 타고 오르지 못함 + 벽에 발을 디딪지 못하는 문제 발생 |
+### 8.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 67 |
+| 목표  | (Stage 3) Object 배치 |
+| 작업 내용  | Stage 3 Design 업데이트함 |
+| 진행 시간  | 2025.06.02 12:30 ~ 16:30 (4시간) |
+| 장소       | 302동 |
+| 참여자  | 임민수 |
+| 내역 | [PR ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
