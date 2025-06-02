@@ -101,4 +101,4 @@
 | 진행 시간  | 2025.06.02 12:30 ~ 16:30 (4시간) |
 | 장소       | 302동 |
 | 참여자  | 임민수 |
-| 내역 | [PR ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/28) |
+| 내역 | [PR 34 ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
