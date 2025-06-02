@@ -71,4 +71,24 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
-
+### 7.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 64, 65 |
+| 목표  | Object + Enemy 배치 |
+| 작업 내용  | Big/Small Obj., Enemy 배치 v1 |
+| 진행 시간  | 2025.06.01 20:00 ~ 22:00 <br>총 2시간 |
+| 장소       | 서울대입구역 카페 |
+| 참여자  | 박병호 |
+| 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
+### 8.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 66 |
+| 목표  | Skill 수정 |
+| 작업 내용  | 벽타기 Skill v1 |
+| 진행 시간  | 2025.06.02 13:00 ~ 15:00 <br>총 2시간 |
+| 장소       | 학생회관 |
+| 참여자  | 박병호 |
+| 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
+| 비고 | 벽을 타고 오르지 못함 + 벽에 발을 디딪지 못하는 문제 발생 |
