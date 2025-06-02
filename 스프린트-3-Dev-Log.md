@@ -92,7 +92,7 @@
 | 참여자  | 박병호 |
 | 내역 | [PR 33](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/33) |
 | 비고 | 벽을 타고 오르지 못함 + 벽에 발을 디딪지 못하는 문제 발생 |
-### 8.
+### 9.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 67 |
@@ -102,3 +102,15 @@
 | 장소       | 302동 |
 | 참여자  | 임민수 |
 | 내역 | [PR 34 ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
+
+## ~ 06.07
+### 6.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 78, 79 |
+| 목표  | Testing PlayMode code 작성, Testing CI/CD tool 도입 |
+| 작업 내용  | Player Control 관련 PlayMode 코드 수정, unity-test-runner 도입, 테스트 통과 확인 |
+| 진행 시간  | 2025.06.02 21:30 ~ 23:00 <br>총 1시간 30분 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
