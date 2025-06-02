@@ -10,3 +10,4 @@
 - [Sprint1 Scrum1](스프린트-1-비정기-회의-1) (스프린트 1 스크럼은 비정기 회의, 슬랙 봇과 함께 진행)
 - [Sprint2 Scrum1](Sprint2-Scrum1)
 - [Sprint2 Scrum2](Sprint2-Scrum2)
+- [Sprint3 Scrum](https://www.notion.so/TEAM09-SCRUM-1ffc5a527508818aa14afaa8870fc32c)
