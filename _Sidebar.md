@@ -9,5 +9,6 @@
 ## 기타 문서
 - [Dev Log](Dev-Log)
 - [Design Pattern](Design-Pattern)
+- [Testing](Testing)
 - Assets
 - [Refactoring](Refactoring)
