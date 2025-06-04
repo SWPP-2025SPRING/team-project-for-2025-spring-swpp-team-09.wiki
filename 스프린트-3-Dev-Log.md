@@ -123,4 +123,4 @@
 | 진행 시간  | 2025.06.02 22:00 ~ 23:30 <br>총 1시간 30분 |
 | 장소       | 집 |
 | 참여자  | 오정윤 |
-| 내역 | [PR 34](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
+| 내역 | [PR 36](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/36) |
