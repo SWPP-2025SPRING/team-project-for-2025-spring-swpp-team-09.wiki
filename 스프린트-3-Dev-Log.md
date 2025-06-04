@@ -114,3 +114,13 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
+### 7.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 78 |
+| 목표  | Testing PlayMode code 작성 |
+| 작업 내용  | PlayerMovementTests 수정 및 PlayerCombatTests 작성, 관련된 타 스크립트 변수 수정 |
+| 진행 시간  | 2025.06.02 22:00 ~ 23:30 <br>총 1시간 30분 |
+| 장소       | 집 |
+| 참여자  | 오정윤 |
+| 내역 | [PR 34](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
