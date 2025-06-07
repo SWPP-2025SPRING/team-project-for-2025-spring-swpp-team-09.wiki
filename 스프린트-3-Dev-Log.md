@@ -104,7 +104,7 @@
 | 내역 | [PR 34 ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
 
 ## ~ 06.07
-### 6.
+### 10.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 78, 79 |
@@ -114,7 +114,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
-### 7.
+### 11.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 78 |
@@ -124,7 +124,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 36](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/36) |
-### 8.
+### 12.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 67 |
@@ -134,7 +134,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | 아직 PR 생성 이전임 |
-### 9.
+### 13.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 68 |
@@ -144,7 +144,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | 아직 PR 생성 이전임 |
-### 10.
+### 14.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 77, 80 |
@@ -154,4 +154,14 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 38](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/38) |
-
+### 15.
+| 항목       | 내용 |
+|------------|------|
+| Task ID       | 66 |
+| 목표  | Skill 수정 |
+| 작업 내용  | 벽타기 Skill v2 |
+| 진행 시간  | 2025.06.06 20:00 ~ 22:00 <br>총 2시간 |
+| 장소       | 집 |
+| 참여자  | 박병호 |
+| 내역 | [PR 40](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/40) |
+| 비고 | 벽에 발을 디딪지 못하는 문제 발생 및 기존 Movement 상 glitch 발생 (Double Jump 오류) |
