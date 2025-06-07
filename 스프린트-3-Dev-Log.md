@@ -84,6 +84,16 @@
 ### 8.
 | 항목       | 내용 |
 |------------|------|
+| Task ID       | 79 |
+| 목표  | Crane Mover |
+| 작업 내용  | Crane Mover Script 구현 (바람 기믹 배제) |
+| 진행 시간  | 2025.06.01 22:00 ~ 23:00 <br>총 1시간 |
+| 장소       | 서울대입구역 카페 |
+| 참여자  | 박병호 |
+| 내역 | [PR 33](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/33) |
+### 9.
+| 항목       | 내용 |
+|------------|------|
 | Task ID       | 66 |
 | 목표  | Skill 수정 |
 | 작업 내용  | 벽타기 Skill v1 |
@@ -92,7 +102,7 @@
 | 참여자  | 박병호 |
 | 내역 | [PR 33](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/33) |
 | 비고 | 벽을 타고 오르지 못함 + 벽에 발을 디딪지 못하는 문제 발생 |
-### 9.
+### 10.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 67 |
@@ -104,7 +114,7 @@
 | 내역 | [PR 34 ](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/34) |
 
 ## ~ 06.07
-### 10.
+### 11.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 78, 79 |
@@ -114,7 +124,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 32](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/32) |
-### 11.
+### 12.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 78 |
@@ -124,7 +134,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 36](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/36) |
-### 12.
+### 13.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 67 |
@@ -134,7 +144,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | 아직 PR 생성 이전임 |
-### 13.
+### 14.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 68 |
@@ -144,7 +154,7 @@
 | 장소       | 집 |
 | 참여자  | 임민수 |
 | 내역 | 아직 PR 생성 이전임 |
-### 14.
+### 15.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 77, 80 |
@@ -154,7 +164,7 @@
 | 장소       | 집 |
 | 참여자  | 오정윤 |
 | 내역 | [PR 38](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/pull/38) |
-### 15.
+### 16.
 | 항목       | 내용 |
 |------------|------|
 | Task ID       | 66 |
