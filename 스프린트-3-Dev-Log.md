@@ -64,7 +64,7 @@
 ### 6.
 | 항목       | 내용 |
 |------------|------|
-| Task ID       | 78, 79 |
+| Task ID       | 77, 78 |
 | 목표  | Testing PlayMode code 작성, Testing CI/CD tool 도입 |
 | 작업 내용  | Player Control 관련 PlayMode 코드 작성, unity-test-runner 도입 및 확인 |
 | 진행 시간  | 2025.06.01 00:00 ~ 02:20 <br>총 2시간 30분 |
@@ -117,7 +117,7 @@
 ### 11.
 | 항목       | 내용 |
 |------------|------|
-| Task ID       | 78, 79 |
+| Task ID       | 77, 78 |
 | 목표  | Testing PlayMode code 작성, Testing CI/CD tool 도입 |
 | 작업 내용  | Player Control 관련 PlayMode 코드 수정, unity-test-runner 도입, 테스트 통과 확인 |
 | 진행 시간  | 2025.06.02 21:30 ~ 23:00 <br>총 1시간 30분 |
@@ -127,7 +127,7 @@
 ### 12.
 | 항목       | 내용 |
 |------------|------|
-| Task ID       | 78 |
+| Task ID       | 77 |
 | 목표  | Testing PlayMode code 작성 |
 | 작업 내용  | PlayerMovementTests 수정 및 PlayerCombatTests 작성, 관련된 타 스크립트 변수 수정 |
 | 진행 시간  | 2025.06.02 22:00 ~ 23:30 <br>총 1시간 30분 |
