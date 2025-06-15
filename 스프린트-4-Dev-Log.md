@@ -8,7 +8,7 @@
 | 진행 시간  | 2025.06.13 19:00 ~ 23:00 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 |  |
+| 내역 | [commit 4121429](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/41214292e167897372f88aa2a37a5c47e3f76108) |
 
 | 항목       | 내용 |
 |------------|------|
@@ -18,6 +18,6 @@
 | 진행 시간  | 2025.06.15 16:00 ~ 18:00, 21:00 ~ 24:00 |
 | 장소       | 집 |
 | 참여자  | 임민수 |
-| 내역 |  |
+| 내역 | [commit c7af6ac](https://github.com/SWPP-2025SPRING/team-project-for-2025-spring-swpp-team-09/commit/c7af6acff352c838c2ac584da854d9faa8eb8a23) |
 ## ~ 06.19
 ## ~ 06.21
