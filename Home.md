@@ -14,6 +14,9 @@
 - [스프린트 3](스프린트-3-문서)
 - [스프린트 4](스프린트-4-문서)
 
+모든 문서는 노션을 통해 관리하고 있습니다.<br>
+[2025 SWPP TEAM 09 Notion](https://www.notion.so/25-1-SWPP-TEAM09-1e5c5a52750880ad9105dce6126edf31)
+
 ## 기타 문서
 - [Scrum](scrum)
 - [Dev Log](Dev-Log)
