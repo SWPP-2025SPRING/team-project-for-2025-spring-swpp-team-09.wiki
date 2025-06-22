@@ -1,5 +1,5 @@
 ## Notion
-[공동 작업 기록](https://www.notion.so/TEAM09-SCRUM-207c5a527508813d8614cf37ad9870c9)
+[공동 작업 기록](https://www.notion.so/TEAM09-SCRUM-207c5a527508813d8614cf37ad9870c9) <br>
 Sprint4는 작업 사항이 많아 따로 Dev Log를 작성하지 않았다. 공동 작업 기록은 위 노션에서 확인할 수 있다.
 ## ~ 06.12
 ## ~ 06.16
